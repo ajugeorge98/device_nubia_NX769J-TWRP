@@ -1,0 +1,8 @@
+[
+  {
+    "remote": "ajugeorge98",
+    "repository": "android_device_nubia_sm86xx-common",
+    "target_path": "device/nubia/sm86xx-common",
+    "branch": "main"
+  }
+]
